@@ -1,0 +1,82 @@
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# testing
+/coverage
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files (can opt-in for committing if needed)
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+vafana-doctor-report.txt
+
+# Backups and temporary files
+*.bak
+*.backup*
+*.before-reset*
+/tsc-check.txt
+/vafana-lint-full.txt
+/phase6-source.txt
+/vafana-phase6-files*.txt
+/src/app/phase6-source.txt
+
+/er.name
+
+# Vafana local backups and development-only artifacts
+/backups/
+/automation/
+/bject Name,Length,LastWriteTime
+/src/middleware.ts.disabled
+*.empty-file-before-restore-*
+
+# Local QA and security reports
+/vafana-code-inspector-report.txt
+/vafana-security-report.txt
+/vafana-tester-report.txt
+
+# Local helper scripts (not required by the deployed app)
+/vafana-code-inspector.ps1
+/vafana-deploy-manager.ps1
+/vafana-security.ps1
+/vafana-tester.ps1
+/vafana-doctor.ps1.before-path-fix
